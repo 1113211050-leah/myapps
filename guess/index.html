@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>終極密碼：猜數字遊戲</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <a href="../index.html" class="back-btn">← 返回應用總覽</a>
+
+        <h1>終極密碼 1 ~ 100</h1>
+        <p class="subtitle">看你能不能用最少次數猜中神秘數字！</p>
+
+        <div class="range-display">
+            目前範圍：<span id="min-range">1</span> ~ <span id="max-range">100</span>
+        </div>
+
+        <div class="input-area">
+            <input type="number" id="guess-input" placeholder="輸入你的數字" min="1" max="100">
+            <button id="guess-btn">猜！</button>
+        </div>
+
+        <div class="msg-box">
+            <p id="message">請輸入數字開始遊戲。</p>
+            <p class="counter">目前猜測次數：<span id="count-num">0</span> 次</p>
+        </div>
+
+        <button id="restart-btn" class="restart-btn hidden">再玩一次</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

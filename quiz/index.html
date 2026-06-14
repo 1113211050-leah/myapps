@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>英文單字趣味測驗</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <a href="../index.html" class="back-btn">← 返回應用總覽</a>
+
+        <h1>英文單字趣味測驗</h1>
+        <p class="subtitle">挑戰一下你的核心英文單字量吧！</p>
+
+        <div id="quiz-box">
+            <div class="progress">問題：<span id="current-question-idx">1</span> / <span id="total-questions-idx">0</span></div>
+            
+            <div class="question-text" id="question-text">題目載入中...</div>
+            
+            <div class="options-container">
+                <button class="option-btn" data-idx="0">選項 A</button>
+                <button class="option-btn" data-idx="1">選項 B</button>
+                <button class="option-btn" data-idx="2">選項 C</button>
+                <button class="option-btn" data-idx="3">選項 D</button>
+            </div>
+
+            <div id="feedback-box" class="feedback-box hidden">
+                <p id="feedback-text"></p>
+                <button id="next-btn" class="next-btn">下一題 →</button>
+            </div>
+        </div>
+
+        <div id="result-box" class="result-box hidden">
+            <h2>🎉 測驗完成！</h2>
+            <div class="score-display">
+                你的總得分為：<span id="final-score">0</span> 分
+            </div>
+            <p id="result-evaluation"></p>
+            <button id="restart-btn" class="restart-btn">重新挑戰</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

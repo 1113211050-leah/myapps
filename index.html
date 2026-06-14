@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>晨芸 的 MyApps 應用總覽</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 min-h-screen flex flex-col justify-between font-sans">
+
+    <header class="bg-indigo-600 text-white text-center py-12 shadow-md">
+        <h1 class="text-4xl font-bold tracking-wide">晨芸 的 MyApps 應用總覽</h1>
+        <p class="mt-2 text-indigo-200">歡迎來到我的網頁前端期末專題，請點選下方卡片體驗應用程式。</p>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 py-12 flex-grow">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden transform hover:-translate-y-2 transition duration-300 flex flex-col justify-between">
+                <div class="p-6">
+                    <div class="text-indigo-500 font-bold text-sm tracking-wider uppercase mb-1">實用工具類</div>
+                    <h2 class="text-2xl font-bold text-gray-800 mb-2">BMI 健康計算機</h2>
+                    <p class="text-gray-600 text-sm leading-relaxed">輸入身高與體重，快速計算出您的 BMI 值，並即時給予客觀的健康體態建議與回饋。</p>
+                </div>
+                <div class="p-6 pt-0">
+                    <a href="./bmi/index.html" class="block text-center bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-2.5 px-4 rounded-lg shadow transition duration-200">
+                        開啟頁面
+                    </a>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden transform hover:-translate-y-2 transition duration-300 flex flex-col justify-between">
+                <div class="p-6">
+                    <div class="text-emerald-500 font-bold text-sm tracking-wider uppercase mb-1">互動遊戲類</div>
+                    <h2 class="text-2xl font-bold text-gray-800 mb-2">終極密碼：猜數字</h2>
+                    <p class="text-gray-600 text-sm leading-relaxed">經典的 1-100 猜數字遊戲！系統隨機出題，考驗你的直覺，並具備次數統計與提示功能。</p>
+                </div>
+                <div class="p-6 pt-0">
+                    <a href="./guess/index.html" class="block text-center bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-2.5 px-4 rounded-lg shadow transition duration-200">
+                        開始遊戲
+                    </a>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden transform hover:-translate-y-2 transition duration-300 flex flex-col justify-between">
+                <div class="p-6">
+                    <div class="text-amber-500 font-bold text-sm tracking-wider uppercase mb-1">數位學習類</div>
+                    <h2 class="text-2xl font-bold text-gray-800 mb-2">英文單字趣味測驗</h2>
+                    <p class="text-gray-600 text-sm leading-relaxed">精選核心英文單字選擇題，具備即時對錯回饋與計分機制，答題完畢立即結算總成績！</p>
+                </div>
+                <div class="p-6 pt-0">
+                    <a href="./quiz/index.html" class="block text-center bg-amber-600 hover:bg-amber-700 text-white font-semibold py-2.5 px-4 rounded-lg shadow transition duration-200">
+                        開始測驗
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="bg-gray-800 text-gray-400 text-center py-4 text-sm">
+        <p>&copy; 2026 晨芸. All Rights Reserved. 智慧化網頁程式期末專題</p>
+    </footer>
+
+</body>
+</html>

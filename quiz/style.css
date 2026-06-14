@@ -1,0 +1,194 @@
+/* 基本重設與背景 */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #333;
+}
+
+/* 主卡片容器 */
+.container {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    width: 100%;
+    max-width: 450px;
+    box-sizing: border-box;
+}
+
+/* 返回首頁按鈕 */
+.back-btn {
+    display: inline-block;
+    text-decoration: none;
+    color: #e67e22;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    transition: color 0.2s;
+}
+.back-btn:hover {
+    color: #d35400;
+}
+
+h1 {
+    font-size: 24px;
+    margin: 0 0 5px 0;
+    color: #2c3e50;
+    text-align: center;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: #7f8c8d;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* 進度條文字 */
+.progress {
+    font-size: 14px;
+    color: #7f8c8d;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* 題目文字樣式 */
+.question-text {
+    font-size: 18px;
+    font-weight: 600;
+    color: #2c3e50;
+    background: #fdf2e9;
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 5px solid #ff9f43;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+/* 選項按鈕容器 */
+.options-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* 單個選項樣式 */
+.option-btn {
+    background: #f8f9fa;
+    color: #495057;
+    border: 2px solid #dee2e6;
+    padding: 12px 15px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    text-align: left;
+    transition: all 0.2s;
+}
+
+.option-btn:hover:not(:disabled) {
+    background: #e9ecef;
+    border-color: #ced4da;
+    transform: translateX(3px);
+}
+
+/* 答題後鎖定按鈕的樣式 */
+.option-btn:disabled {
+    cursor: not-allowed;
+}
+
+/* 正確與錯誤的顏色標記 */
+.option-btn.correct {
+    background: #d4edda !important;
+    border-color: #28a745 !important;
+    color: #155724 !important;
+    font-weight: bold;
+}
+
+.option-btn.wrong {
+    background: #f8d7da !important;
+    border-color: #dc3545 !important;
+    color: #721c24 !important;
+}
+
+/* 即時反饋視窗 */
+.feedback-box {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    background: #e8f4fd;
+    animation: slideUp 0.3s ease-out;
+}
+
+#feedback-text {
+    font-size: 16px;
+    font-weight: bold;
+    margin: 0 0 10px 0;
+}
+
+.next-btn, .restart-btn {
+    background: #ff9f43;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.next-btn:hover {
+    background: #ee5253;
+}
+
+/* 結算總分畫面 */
+.result-box {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.score-display {
+    font-size: 20px;
+    margin: 20px 0;
+    font-weight: 500;
+}
+
+#final-score {
+    font-size: 36px;
+    font-weight: bold;
+    color: #28a745;
+}
+
+#result-evaluation {
+    font-size: 15px;
+    color: #57606f;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.restart-btn {
+    background: #2c3e50;
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+}
+.restart-btn:hover {
+    background: #1a252f;
+}
+
+/* 隱藏工具類 */
+.hidden {
+    display: none;
+}
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}

@@ -1,0 +1,155 @@
+/* 基本重設與背景 */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #333;
+}
+
+/* 主卡片容器 */
+.container {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    width: 100%;
+    max-width: 400px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+/* 返回首頁按鈕 */
+.back-btn {
+    display: block;
+    text-align: left;
+    text-decoration: none;
+    color: #11998e;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    transition: color 0.2s;
+}
+.back-btn:hover {
+    color: #0b6b63;
+}
+
+h1 {
+    font-size: 26px;
+    margin: 0 0 5px 0;
+    color: #2d3748;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: #718096;
+    margin-bottom: 25px;
+}
+
+/* 範圍大字樣式 */
+.range-display {
+    font-size: 24px;
+    font-weight: bold;
+    color: #2d3748;
+    background: #f0fff4;
+    border: 2px dashed #38ef7d;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+#min-range, #max-range {
+    color: #11998e;
+    font-size: 28px;
+}
+
+/* 輸入區域排版 */
+.input-area {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.input-area input {
+    flex: 1;
+    padding: 12px;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 18px;
+    text-align: center;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.input-area input:focus {
+    border-color: #11998e;
+}
+
+.input-area button {
+    background: #11998e;
+    color: white;
+    border: none;
+    padding: 0 25px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.input-area button:hover {
+    background: #0b6b63;
+}
+
+/* 訊息反饋區 */
+.msg-box {
+    background: #f7fafc;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+#message {
+    font-size: 16px;
+    font-weight: 600;
+    color: #4a5568;
+    margin: 0 0 8px 0;
+}
+
+.counter {
+    font-size: 14px;
+    color: #718096;
+    margin: 0;
+}
+
+#count-num {
+    font-weight: bold;
+    color: #e53e3e;
+}
+
+/* 重新開始按鈕 */
+.restart-btn {
+    width: 100%;
+    background: #2d3748;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.restart-btn:hover {
+    background: #1a202c;
+}
+
+/* 控制隱藏 */
+.hidden {
+    display: none;
+}

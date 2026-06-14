@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI 健康計算機</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <a href="../index.html" class="back-btn">← 返回應用總覽</a>
+
+        <h1>BMI 健康計算機</h1>
+        <p class="subtitle">輸入身高與體重，快速評估體態健康</p>
+
+        <div class="input-group">
+            <label for="height">身高 (公分 cm)：</label>
+            <input type="number" id="height" placeholder="例如：165" min="1" max="300">
+        </div>
+
+        <div class="input-group">
+            <label for="weight">體重 (公斤 kg)：</label>
+            <input type="number" id="weight" placeholder="例如：55" min="1" max="500">
+        </div>
+
+        <button id="calculate-btn">開始計算</button>
+
+        <div id="result-box" class="result-box hidden">
+            <h2>計算結果</h2>
+            <div class="bmi-value">你的 BMI 值：<span id="bmi-num">0.0</span></div>
+            <div class="bmi-status">體態判定：<span id="bmi-status-text">--</span></div>
+            <p id="bmi-advice" class="bmi-advice"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
